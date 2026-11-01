@@ -1,0 +1,27 @@
+# Maven & Java
+target/
+dist/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+hs_err_pid*
+
+# SQLite & local runtime files
+*.db
+*.db-shm
+*.db-wal
+*.tmp
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
